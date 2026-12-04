@@ -278,6 +278,7 @@ Solved Leetcode problems.
 | [1894-merge-strings-alternately](https://github.com/Vedantkulkarni21/Leetcode/tree/master/1894-merge-strings-alternately) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Vedantkulkarni21/Leetcode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2470-removing-stars-from-a-string](https://github.com/Vedantkulkarni21/Leetcode/tree/master/2470-removing-stars-from-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Vedantkulkarni21/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [4102-count-valid-substrings-i](https://github.com/Vedantkulkarni21/Leetcode/tree/main/4102-count-valid-substrings-i/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -322,6 +323,7 @@ Solved Leetcode problems.
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Vedantkulkarni21/Leetcode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1894-merge-strings-alternately](https://github.com/Vedantkulkarni21/Leetcode/tree/master/1894-merge-strings-alternately) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/Vedantkulkarni21/Leetcode/tree/master/2271-rearrange-array-elements-by-sign) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Vedantkulkarni21/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
