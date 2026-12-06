@@ -278,6 +278,7 @@ Solved Leetcode problems.
 | [1894-merge-strings-alternately](https://github.com/Vedantkulkarni21/Leetcode/tree/master/1894-merge-strings-alternately) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Vedantkulkarni21/Leetcode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2470-removing-stars-from-a-string](https://github.com/Vedantkulkarni21/Leetcode/tree/master/2470-removing-stars-from-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Vedantkulkarni21/Leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Vedantkulkarni21/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [4102-count-valid-substrings-i](https://github.com/Vedantkulkarni21/Leetcode/tree/main/4102-count-valid-substrings-i/) | Medium |
 ## Sliding Window
@@ -331,6 +332,7 @@ Solved Leetcode problems.
 | [2271-rearrange-array-elements-by-sign](https://github.com/Vedantkulkarni21/Leetcode/tree/master/2271-rearrange-array-elements-by-sign) |
 | [2428-equal-row-and-column-pairs](https://github.com/Vedantkulkarni21/Leetcode/tree/master/2428-equal-row-and-column-pairs) |
 | [2470-removing-stars-from-a-string](https://github.com/Vedantkulkarni21/Leetcode/tree/master/2470-removing-stars-from-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Vedantkulkarni21/Leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -340,6 +342,7 @@ Solved Leetcode problems.
 | [0496-next-greater-element-i](https://github.com/Vedantkulkarni21/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/Vedantkulkarni21/Leetcode/tree/master/0735-asteroid-collision) |
 | [2470-removing-stars-from-a-string](https://github.com/Vedantkulkarni21/Leetcode/tree/master/2470-removing-stars-from-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Vedantkulkarni21/Leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
