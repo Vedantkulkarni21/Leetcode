@@ -432,4 +432,8 @@ Solved Leetcode problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [4102-count-valid-substrings-i](https://github.com/Vedantkulkarni21/Leetcode/tree/main/4102-count-valid-substrings-i/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Vedantkulkarni21/Leetcode/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
